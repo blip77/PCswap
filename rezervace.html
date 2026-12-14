@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rezervace servisu a konzultací — PCswap</title>
+    <meta
+      name="description"
+      content="Rezervujte servis PC, diagnostiku nebo konzultaci sestavy u PCswap."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html" aria-label="PCswap domů">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-word">PC<span>swap</span></span>
+        </a>
+        <nav class="nav" aria-label="Hlavní navigace">
+          <a href="index.html">Domů</a>
+          <a href="katalog.html">Katalog</a>
+          <a class="is-active" href="rezervace.html">Rezervace</a>
+          <a href="profil.html">Profil</a>
+          <a href="admin.html">Správa</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn-ghost btn-sm" href="profil.html">Můj účet</a>
+          <a class="btn btn-primary btn-sm" href="rezervace.html">Rezervovat servis</a>
+          <button class="menu-toggle" type="button" aria-label="Menu">
+            <i></i><i></i><i></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Servis · konzultace · péče</p>
+          <h1>Rezervace termínu</h1>
+          <p>
+            Vyberte službu, termín a preferovaného technika. Specifikace vašeho PC se načte
+            z profilu — technik ji uvidí před příchodem.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top: 0">
+        <div class="container booking-layout">
+          <div class="booking-card">
+            <h3>1. Typ služby</h3>
+            <div class="service-options">
+              <div class="service-option is-selected">
+                <span class="radio" aria-hidden="true"></span>
+                <div>
+                  <strong>Kompletní diagnostika</strong>
+                  <p class="muted" style="font-size: 0.88rem; margin-top: 0.2rem">
+                    Stress-test, teploty, disky, napájení · cca 60&nbsp;min
+                  </p>
+                </div>
+                <span class="price">890&nbsp;Kč</span>
+              </div>
+              <div class="service-option">
+                <span class="radio" aria-hidden="true"></span>
+                <div>
+                  <strong>Konzultace sestavy</strong>
+                  <p class="muted" style="font-size: 0.88rem; margin-top: 0.2rem">
+                    Online / osobně · návrh podle rozpočtu · 45&nbsp;min
+                  </p>
+                </div>
+                <span class="price">490&nbsp;Kč</span>
+              </div>
+              <div class="service-option">
+                <span class="radio" aria-hidden="true"></span>
+                <div>
+                  <strong>Čištění &amp; pasta</strong>
+                  <p class="muted" style="font-size: 0.88rem; margin-top: 0.2rem">
+                    Demontáž chladiče, výměna pasty, kontrola pastek
+                  </p>
+                </div>
+                <span class="price">1&nbsp;190&nbsp;Kč</span>
+              </div>
+              <div class="service-option">
+                <span class="radio" aria-hidden="true"></span>
+                <div>
+                  <strong>Péče o PC — balíček</strong>
+                  <p class="muted" style="font-size: 0.88rem; margin-top: 0.2rem">
+                    2× diagnostika / rok + prioritní termíny
+                  </p>
+                </div>
+                <span class="price">2&nbsp;490&nbsp;Kč</span>
+              </div>
+            </div>
+
+            <h3 style="margin-top: 1.75rem">2. Kontakt a PC</h3>
+            <div class="form-grid two">
+              <div class="field">
+                <label for="name">Jméno a příjmení</label>
+                <input id="name" type="text" value="Martin Veselý" readonly />
+              </div>
+              <div class="field">
+                <label for="email">E-mail</label>
+                <input id="email" type="email" value="martin.vesely@email.cz" readonly />
+              </div>
+              <div class="field">
+                <label for="phone">Telefon</label>
+                <input id="phone" type="tel" value="+420 725 441 902" readonly />
+              </div>
+              <div class="field">
+                <label for="branch">Pobočka</label>
+                <select id="branch" aria-label="Pobočka">
+                  <option selected>Praha — Korunní 98</option>
+                  <option>Brno — Veveří 12</option>
+                  <option>Online konzultace</option>
+                </select>
+              </div>
+              <div class="field" style="grid-column: 1 / -1">
+                <label for="note">Poznámka k závadě / požadavku</label>
+                <textarea id="note" readonly>
+PC se po 40 minutách hry vypíná. Teploty GPU cca 84 °C. Preferuji dopolední termín.
+                </textarea>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="booking-card">
+              <h3 data-live="month-title" data-prefix="3. Termín — ">3. Termín — Prosinec 2026</h3>
+              <div class="calendar">
+                <div class="calendar-head">
+                  <strong data-live="month-title">Prosinec 2026</strong>
+                  <div class="hero-cta">
+                    <span class="btn btn-sm btn-ghost">←</span>
+                    <span class="btn btn-sm btn-ghost">→</span>
+                  </div>
+                </div>
+                <div class="calendar-grid" data-live="calendar-grid" aria-label="Kalendář termínů">
+                  <div class="cal-label">Po</div>
+                  <div class="cal-label">Út</div>
+                  <div class="cal-label">St</div>
+                  <div class="cal-label">Čt</div>
+                  <div class="cal-label">Pá</div>
+                  <div class="cal-label">So</div>
+                  <div class="cal-label">Ne</div>
+
+                  <div class="cal-day muted">30</div>
+                  <div class="cal-day muted">1</div>
+                  <div class="cal-day available">2</div>
+                  <div class="cal-day available selected">3</div>
+                  <div class="cal-day available">4</div>
+                  <div class="cal-day muted">5</div>
+                  <div class="cal-day muted">6</div>
+
+                  <div class="cal-day available">7</div>
+                  <div class="cal-day available">8</div>
+                  <div class="cal-day busy">9</div>
+                  <div class="cal-day available">10</div>
+                  <div class="cal-day available">11</div>
+                  <div class="cal-day muted">12</div>
+                  <div class="cal-day muted">13</div>
+
+                  <div class="cal-day available">14</div>
+                  <div class="cal-day available">15</div>
+                  <div class="cal-day available">16</div>
+                  <div class="cal-day busy">17</div>
+                  <div class="cal-day available">18</div>
+                  <div class="cal-day muted">19</div>
+                  <div class="cal-day muted">20</div>
+
+                  <div class="cal-day available">21</div>
+                  <div class="cal-day available">22</div>
+                  <div class="cal-day available">23</div>
+                  <div class="cal-day off muted">24</div>
+                  <div class="cal-day off muted">25</div>
+                  <div class="cal-day muted">26</div>
+                  <div class="cal-day muted">27</div>
+                </div>
+                <div>
+                  <p class="muted" data-live="selected-slot" style="font-size: 0.85rem; margin-bottom: 0.35rem">
+                    Volné sloty · čtvrtek 3. 12.
+                  </p>
+                  <div class="slots">
+                    <span class="slot">08:30</span>
+                    <span class="slot is-active">10:00</span>
+                    <span class="slot">11:30</span>
+                    <span class="slot">14:00</span>
+                    <span class="slot">16:30</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="booking-card" style="margin-top: 1.25rem">
+              <h3>4. Technik na směně</h3>
+              <div class="tech-card">
+                <div class="avatar">TN</div>
+                <div>
+                  <strong>Tomáš Novák</strong>
+                  <p class="muted" style="font-size: 0.85rem">
+                    Senior technik · GPU &amp; chlazení · směna Ráno
+                  </p>
+                  <span class="pill" style="margin-top: 0.35rem">Doporučený</span>
+                </div>
+              </div>
+              <div class="tech-card">
+                <div class="avatar">EK</div>
+                <div>
+                  <strong>Eva Králová</strong>
+                  <p class="muted" style="font-size: 0.85rem">
+                    Konzultace sestav · sklad · směna Dopoledne
+                  </p>
+                </div>
+              </div>
+              <div class="tech-card">
+                <div class="avatar">JH</div>
+                <div>
+                  <strong>Jan Horák</strong>
+                  <p class="muted" style="font-size: 0.85rem">
+                    Servis notebooků &amp; desktopů · směna Odpoledne
+                  </p>
+                </div>
+              </div>
+
+              <div
+                style="
+                  margin-top: 1rem;
+                  padding-top: 1rem;
+                  border-top: 1px solid var(--line);
+                  display: flex;
+                  flex-wrap: wrap;
+                  justify-content: space-between;
+                  gap: 0.75rem;
+                  align-items: center;
+                "
+              >
+                <div>
+                  <span class="muted" style="font-size: 0.85rem">Souhrn rezervace</span>
+                  <div class="price" data-live="booking-sum" style="font-size: 1.35rem">890&nbsp;Kč · 3. 12. 10:00</div>
+                </div>
+                <a class="btn btn-accent btn-lg" href="profil.html">Potvrdit rezervaci</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <span class="logo-word">PC<span>swap</span></span>
+          </div>
+          <p>Rezervace se napojují na rozvrh směn 10 zaměstnanců ve správě firmy.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Zákazník</h4>
+          <a href="katalog.html">Katalog &amp; šablony</a>
+          <a href="rezervace.html">Rezervace servisu</a>
+          <a href="profil.html">Uživatelský profil</a>
+        </div>
+        <div class="footer-col">
+          <h4>Firma</h4>
+          <a href="admin.html">Evidence objednávek</a>
+          <a href="admin.html">Sklad komponent</a>
+          <a href="admin.html">Rozvrh směn</a>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <address>
+            PCswap s.r.o.<br />
+            Korunní 98, Praha 10<br />
+            servis@pcswap.cz
+          </address>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-live="year">2026</span> PCswap · Semestrální práce · HTML &amp; CSS</span>
+        <span>Responzivní layout · bez frameworků</span>
+      </div>
+    </footer>
+    <script src="js/dates.js"></script>
+  </body>
+</html>

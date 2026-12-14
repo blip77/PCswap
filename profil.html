@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Uživatelský profil — PCswap</title>
+    <meta
+      name="description"
+      content="Profil zákazníka PCswap se specifikací PC, historií objednávek a hlídacím agentem."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html" aria-label="PCswap domů">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-word">PC<span>swap</span></span>
+        </a>
+        <nav class="nav" aria-label="Hlavní navigace">
+          <a href="index.html">Domů</a>
+          <a href="katalog.html">Katalog</a>
+          <a href="rezervace.html">Rezervace</a>
+          <a class="is-active" href="profil.html">Profil</a>
+          <a href="admin.html">Správa</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn-ghost btn-sm" href="profil.html">Můj účet</a>
+          <a class="btn btn-primary btn-sm" href="rezervace.html">Rezervovat servis</a>
+          <button class="menu-toggle" type="button" aria-label="Menu">
+            <i></i><i></i><i></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero" style="padding-bottom: 0">
+        <div class="container">
+          <p class="eyebrow">Zákaznický účet</p>
+          <h1>Můj profil</h1>
+          <p>
+            Specifikace PC, historie objednávek a hlídací agent — vše na jednom místě pro
+            rychlejší servis i lepší nabídky výměn.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container profile-layout">
+          <div class="profile-hero">
+            <div class="profile-identity">
+              <div class="avatar">MV</div>
+              <div>
+                <h1>Martin Veselý</h1>
+                <p class="muted">martin.vesely@email.cz · zákazník od 2023</p>
+                <div style="margin-top: 0.55rem; display: flex; flex-wrap: wrap; gap: 0.4rem">
+                  <span class="pill">Péče o PC aktivní</span>
+                  <span class="pill pill-ok">Ověřený profil</span>
+                </div>
+              </div>
+            </div>
+            <div class="stat-row">
+              <div class="stat">
+                <strong>7</strong>
+                <span>objednávek</span>
+              </div>
+              <div class="stat">
+                <strong>3</strong>
+                <span>hlídané díly</span>
+              </div>
+              <div class="stat">
+                <strong>2</strong>
+                <span>servisy / rok</span>
+              </div>
+              <div class="stat">
+                <strong>12k</strong>
+                <span>Kč ušetřeno swapem</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pc-spec">
+            <p class="eyebrow" style="color: var(--accent)">Moje sestava</p>
+            <h2>Herní desktop — Forge X780 (upravená)</h2>
+            <div class="spec-table">
+              <div class="spec-row"><span>CPU</span><span>AMD Ryzen 7 5800X</span></div>
+              <div class="spec-row"><span>GPU</span><span>ASUS Dual RTX 3070 8GB</span></div>
+              <div class="spec-row"><span>RAM</span><span>32 GB DDR4-3600 CL16</span></div>
+              <div class="spec-row"><span>Úložiště</span><span>1 TB NVMe + 2 TB HDD</span></div>
+              <div class="spec-row"><span>Základní deska</span><span>MSI B550 Tomahawk</span></div>
+              <div class="spec-row"><span>Zdroj</span><span>Seasonic Focus GX-750</span></div>
+              <div class="spec-row"><span>Poslední servis</span><span><span data-live="date" data-days="-32">12. 11. 2025</span> · čištění &amp; pasta</span></div>
+            </div>
+            <div style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.5rem">
+              <a class="btn btn-accent btn-sm" href="rezervace.html">Objednat péči</a>
+              <a class="btn btn-ghost btn-sm" href="katalog.html" style="border-color: rgba(255,255,255,0.2); color:#fff"
+                >Najít upgrade</a
+              >
+            </div>
+          </div>
+
+          <div>
+            <div class="section-head row" style="margin-bottom: 1rem">
+              <div>
+                <h2 style="font-size: 1.35rem">Historie objednávek</h2>
+                <p>Servis, sestavy i nákupy z inzerce</p>
+              </div>
+            </div>
+            <div class="orders">
+              <article class="order-row">
+                <div class="order-top">
+                  <h3>OBJ-2841 · Diagnostika</h3>
+                  <span class="pill pill-amber">Naplánováno</span>
+                </div>
+                <p class="muted" data-live="selected-date" data-suffix=" · 10:00 · Tomáš Novák · Praha" style="font-size: 0.9rem">
+                  3. 12. 2026 · 10:00 · Tomáš Novák · Praha
+                </p>
+                <span class="price">890&nbsp;Kč</span>
+              </article>
+              <article class="order-row">
+                <div class="order-top">
+                  <h3>OBJ-2710 · Samsung 990 Pro 2TB</h3>
+                  <span class="pill pill-ok">Doručeno</span>
+                </div>
+                <p class="muted" style="font-size: 0.9rem">
+                  <span data-live="date" data-days="-26">18. 1. 2026</span> · sklad Brno · montáž zdarma
+                </p>
+                <span class="price">4&nbsp;190&nbsp;Kč</span>
+              </article>
+              <article class="order-row">
+                <div class="order-top">
+                  <h3>OBJ-2598 · Čištění &amp; pasta</h3>
+                  <span class="pill pill-muted">Uzavřeno</span>
+                </div>
+                <p class="muted" style="font-size: 0.9rem">
+                  <span data-live="date" data-days="-32">12. 11. 2025</span> · Eva Králová · teplota GPU −9&nbsp;°C
+                </p>
+                <span class="price">1&nbsp;190&nbsp;Kč</span>
+              </article>
+              <article class="order-row">
+                <div class="order-top">
+                  <h3>OBJ-2412 · Swap RTX 3060 → 3070</h3>
+                  <span class="pill pill-muted">Uzavřeno</span>
+                </div>
+                <p class="muted" style="font-size: 0.9rem">
+                  <span data-live="date" data-days="-133">3. 8. 2025</span> · výměna + doplatek · záruka 6 měs.
+                </p>
+                <span class="price">4&nbsp;500&nbsp;Kč</span>
+              </article>
+              <article class="order-row">
+                <div class="order-top">
+                  <h3>OBJ-2201 · Konzultace sestavy</h3>
+                  <span class="pill pill-muted">Uzavřeno</span>
+                </div>
+                <p class="muted" style="font-size: 0.9rem">
+                  <span data-live="date" data-days="-244">14. 4. 2025</span> · online · návrh Forge X780 Lite
+                </p>
+                <span class="price">490&nbsp;Kč</span>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <div class="section-head row" style="margin-bottom: 1rem">
+              <div>
+                <h2 style="font-size: 1.35rem">
+                  <span class="live-dot" aria-hidden="true"></span>Hlídací agent
+                </h2>
+                <p>Sleduje katalog a sklad — upozorní při shodě ceny a stavu</p>
+              </div>
+              <a class="btn btn-sm btn-primary" href="katalog.html">Přidat díl</a>
+            </div>
+            <div class="watch-list">
+              <article class="watch-item">
+                <div>
+                  <h3>RTX 4070 Super · max 16&nbsp;500&nbsp;Kč</h3>
+                  <p>Stav výborný / nový · Praha nebo Brno · 1 shoda dnes</p>
+                </div>
+                <span class="pill pill-ok">Shoda</span>
+              </article>
+              <article class="watch-item">
+                <div>
+                  <h3>Ryzen 7 7800X3D · max 8&nbsp;500&nbsp;Kč</h3>
+                  <p>Včetně záruky PCswap · výměna CPU možná</p>
+                </div>
+                <span class="pill pill-amber">Sleduje</span>
+              </article>
+              <article class="watch-item">
+                <div>
+                  <h3>DDR5 32GB 6000 CL30 · max 2&nbsp;900&nbsp;Kč</h3>
+                  <p>Preferovaný Kingston / Corsair · skladem 3 ks</p>
+                </div>
+                <span class="pill">Sleduje</span>
+              </article>
+            </div>
+
+            <div class="booking-card" style="margin-top: 1.25rem">
+              <h3>Rychlé akce</h3>
+              <div class="hero-cta" style="margin-top: 0.75rem">
+                <a class="btn btn-accent" href="rezervace.html">Nová rezervace</a>
+                <a class="btn btn-ghost" href="katalog.html">Otevřít katalog</a>
+                <a class="btn btn-ghost" href="admin.html">Stav objednávky</a>
+              </div>
+              <p class="muted" style="margin-top: 1rem; font-size: 0.88rem">
+                Tip: Uložte aktuální specifikaci PC před servisem — technik ji uvidí v
+                objednávce OBJ-2841.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <span class="logo-word">PC<span>swap</span></span>
+          </div>
+          <p>Profil propojuje specifikaci PC s rezervacemi, objednávkami a hlídacím agentem.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Zákazník</h4>
+          <a href="katalog.html">Katalog &amp; šablony</a>
+          <a href="rezervace.html">Rezervace servisu</a>
+          <a href="profil.html">Uživatelský profil</a>
+        </div>
+        <div class="footer-col">
+          <h4>Firma</h4>
+          <a href="admin.html">Evidence objednávek</a>
+          <a href="admin.html">Sklad komponent</a>
+          <a href="admin.html">Rozvrh směn</a>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <address>
+            PCswap s.r.o.<br />
+            Korunní 98, Praha 10<br />
+            servis@pcswap.cz
+          </address>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-live="year">2026</span> PCswap · Semestrální práce · HTML &amp; CSS</span>
+        <span>Responzivní layout · bez frameworků</span>
+      </div>
+    </footer>
+    <script src="js/dates.js"></script>
+  </body>
+</html>

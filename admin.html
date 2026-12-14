@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interní správa — PCswap</title>
+    <meta
+      name="description"
+      content="Interní správa PCswap: objednávky, sklad, zaměstnanci, směny a manažerské přehledy."
+    />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html" aria-label="PCswap domů">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-word">PC<span>swap</span></span>
+        </a>
+        <nav class="nav" aria-label="Hlavní navigace">
+          <a href="index.html">Domů</a>
+          <a href="katalog.html">Katalog</a>
+          <a href="rezervace.html">Rezervace</a>
+          <a href="profil.html">Profil</a>
+          <a class="is-active" href="admin.html">Správa</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn-ghost btn-sm" href="profil.html">Můj účet</a>
+          <a class="btn btn-primary btn-sm" href="rezervace.html">Rezervovat servis</a>
+          <button class="menu-toggle" type="button" aria-label="Menu">
+            <i></i><i></i><i></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="container admin-shell">
+        <div class="admin-top">
+          <div>
+            <p class="eyebrow">Interní rozhraní</p>
+            <h1>Správa PCswap</h1>
+            <p class="muted">Objednávky · sklad · 10 zaměstnanců · tržby</p>
+          </div>
+          <div class="hero-cta">
+            <span class="btn btn-ghost btn-sm">Export CSV</span>
+            <span class="btn btn-accent btn-sm">Nová objednávka</span>
+          </div>
+        </div>
+
+        <nav class="admin-nav" aria-label="Sekce správy">
+          <a class="is-active" href="#prehled">Přehled</a>
+          <a href="#objednavky">Objednávky</a>
+          <a href="#sklad">Sklad</a>
+          <a href="#zamestnanci">Zaměstnanci</a>
+          <a href="#smeny">Směny</a>
+          <a href="#trzby">Tržby</a>
+        </nav>
+
+        <div class="kpi-grid" id="prehled">
+          <div class="kpi">
+            <span>Tržby tento týden</span>
+            <strong>428&nbsp;640&nbsp;Kč</strong>
+            <em>+12,4 % vs. min. týden</em>
+          </div>
+          <div class="kpi">
+            <span>Otevřené objednávky</span>
+            <strong>37</strong>
+            <em>+5 nových dnes</em>
+          </div>
+          <div class="kpi">
+            <span>Položky skladu</span>
+            <strong>1&nbsp;184</strong>
+            <em class="down">12 pod minimem</em>
+          </div>
+          <div class="kpi">
+            <span>Obsazenost směn</span>
+            <strong>92&nbsp;%</strong>
+            <em>2 volné sloty zítra</em>
+          </div>
+        </div>
+
+        <div class="admin-panels">
+          <section class="panel" id="trzby">
+            <div class="panel-head">
+              <h2>Tržby &amp; prodeje · posledních 7 dní</h2>
+              <span class="pill">Manažerský přehled</span>
+            </div>
+            <div class="chart" aria-label="Sloupcový graf tržeb">
+              <div class="bar"><i style="height: 48%"></i><span>Po</span></div>
+              <div class="bar"><i style="height: 62%"></i><span>Út</span></div>
+              <div class="bar"><i style="height: 55%"></i><span>St</span></div>
+              <div class="bar"><i style="height: 78%"></i><span>Čt</span></div>
+              <div class="bar"><i style="height: 91%"></i><span>Pá</span></div>
+              <div class="bar"><i style="height: 40%"></i><span>So</span></div>
+              <div class="bar"><i style="height: 34%"></i><span>Ne</span></div>
+            </div>
+            <div class="stat-row" style="margin-top: 1.25rem">
+              <div class="stat">
+                <strong>186&nbsp;k</strong>
+                <span>prodej sestav</span>
+              </div>
+              <div class="stat">
+                <strong>142&nbsp;k</strong>
+                <span>inzerce / sklad</span>
+              </div>
+              <div class="stat">
+                <strong>68&nbsp;k</strong>
+                <span>servis &amp; péče</span>
+              </div>
+              <div class="stat">
+                <strong>32&nbsp;k</strong>
+                <span>výměny (swap)</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel" id="sklad">
+            <div class="panel-head">
+              <h2>Sklad komponent</h2>
+              <span class="pill pill-signal">12 pod minimem</span>
+            </div>
+            <div class="stock-list">
+              <div class="stock-row">
+                <div style="width: 100%">
+                  <div class="stock-meta">
+                    <strong>RTX 4070 Super</strong>
+                    <span>4 / min 6</span>
+                  </div>
+                  <div class="meter low"><i style="width: 35%"></i></div>
+                </div>
+              </div>
+              <div class="stock-row">
+                <div style="width: 100%">
+                  <div class="stock-meta">
+                    <strong>Ryzen 7 7800X3D</strong>
+                    <span>7 / min 5</span>
+                  </div>
+                  <div class="meter mid"><i style="width: 58%"></i></div>
+                </div>
+              </div>
+              <div class="stock-row">
+                <div style="width: 100%">
+                  <div class="stock-meta">
+                    <strong>DDR5 32GB 6000</strong>
+                    <span>18 / min 10</span>
+                  </div>
+                  <div class="meter"><i style="width: 82%"></i></div>
+                </div>
+              </div>
+              <div class="stock-row">
+                <div style="width: 100%">
+                  <div class="stock-meta">
+                    <strong>Samsung 990 Pro 2TB</strong>
+                    <span>3 / min 8</span>
+                  </div>
+                  <div class="meter low"><i style="width: 28%"></i></div>
+                </div>
+              </div>
+              <div class="stock-row">
+                <div style="width: 100%">
+                  <div class="stock-meta">
+                    <strong>NZXT H5 Flow</strong>
+                    <span>11 / min 4</span>
+                  </div>
+                  <div class="meter"><i style="width: 90%"></i></div>
+                </div>
+              </div>
+              <div class="stock-row">
+                <div style="width: 100%">
+                  <div class="stock-meta">
+                    <strong>Seasonic Focus GX-750</strong>
+                    <span>5 / min 6</span>
+                  </div>
+                  <div class="meter mid"><i style="width: 45%"></i></div>
+                </div>
+              </div>
+              <div class="stock-row">
+                <div style="width: 100%">
+                  <div class="stock-meta">
+                    <strong>Thermal Grizzly Kryonaut</strong>
+                    <span>2 / min 12</span>
+                  </div>
+                  <div class="meter low"><i style="width: 16%"></i></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel span-2" id="objednavky">
+            <div class="panel-head">
+              <h2>Evidence objednávek</h2>
+              <span class="pill">Živý přehled</span>
+            </div>
+            <div style="overflow-x: auto">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Zákazník</th>
+                    <th>Typ</th>
+                    <th>Technik</th>
+                    <th>Stav</th>
+                    <th>Částka</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>OBJ-2841</td>
+                    <td>Martin Veselý</td>
+                    <td>Diagnostika</td>
+                    <td>Tomáš Novák</td>
+                    <td><span class="pill pill-amber">Naplánováno</span></td>
+                    <td>890&nbsp;Kč</td>
+                  </tr>
+                  <tr>
+                    <td>OBJ-2839</td>
+                    <td>Klára Malá</td>
+                    <td>Sestava Creator Pulse</td>
+                    <td>Eva Králová</td>
+                    <td><span class="pill">Ve stavbě</span></td>
+                    <td>62&nbsp;490&nbsp;Kč</td>
+                  </tr>
+                  <tr>
+                    <td>OBJ-2836</td>
+                    <td>Petr Dvořák</td>
+                    <td>Swap GPU</td>
+                    <td>Jan Horák</td>
+                    <td><span class="pill pill-ok">Připraveno</span></td>
+                    <td>3&nbsp;500&nbsp;Kč</td>
+                  </tr>
+                  <tr>
+                    <td>OBJ-2831</td>
+                    <td>Lucie Benešová</td>
+                    <td>Čištění &amp; pasta</td>
+                    <td>Anna Svobodová</td>
+                    <td><span class="pill pill-ok">Hotovo</span></td>
+                    <td>1&nbsp;190&nbsp;Kč</td>
+                  </tr>
+                  <tr>
+                    <td>OBJ-2828</td>
+                    <td>Firma NordIT</td>
+                    <td>5× Office Quiet</td>
+                    <td>Martin Černý</td>
+                    <td><span class="pill">Expedice</span></td>
+                    <td>93&nbsp;950&nbsp;Kč</td>
+                  </tr>
+                  <tr>
+                    <td>OBJ-2822</td>
+                    <td>Ondřej Marek</td>
+                    <td>Inzerát RTX 4070 S</td>
+                    <td>—</td>
+                    <td><span class="pill pill-amber">Čeká platbu</span></td>
+                    <td>16&nbsp;490&nbsp;Kč</td>
+                  </tr>
+                  <tr>
+                    <td>OBJ-2817</td>
+                    <td>Helena Richter</td>
+                    <td>Konzultace sestavy</td>
+                    <td>Eva Králová</td>
+                    <td><span class="pill pill-ok">Hotovo</span></td>
+                    <td>490&nbsp;Kč</td>
+                  </tr>
+                  <tr>
+                    <td>OBJ-2811</td>
+                    <td>David Urban</td>
+                    <td>LAN Pocket sestava</td>
+                    <td>Filip Procházka</td>
+                    <td><span class="pill">Ve stavbě</span></td>
+                    <td>27&nbsp;450&nbsp;Kč</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel span-2" id="zamestnanci">
+            <div class="panel-head">
+              <h2>Zaměstnanci (10)</h2>
+              <span class="pill pill-ok">8 na směně dnes</span>
+            </div>
+            <div class="employee-grid">
+              <article class="employee">
+                <div class="avatar">TN</div>
+                <div>
+                  <h3>Tomáš Novák</h3>
+                  <p>Senior technik · Praha</p>
+                  <span class="pill" style="margin-top: 0.3rem">Ráno</span>
+                </div>
+              </article>
+              <article class="employee">
+                <div class="avatar">EK</div>
+                <div>
+                  <h3>Eva Králová</h3>
+                  <p>Konzultantka · Praha</p>
+                  <span class="pill" style="margin-top: 0.3rem">Dopoledne</span>
+                </div>
+              </article>
+              <article class="employee">
+                <div class="avatar">JH</div>
+                <div>
+                  <h3>Jan Horák</h3>
+                  <p>Servisní technik · Praha</p>
+                  <span class="pill" style="margin-top: 0.3rem">Odpoledne</span>
+                </div>
+              </article>
+              <article class="employee">
+                <div class="avatar">AS</div>
+                <div>
+                  <h3>Anna Svobodová</h3>
+                  <p>Servis · Brno</p>
+                  <span class="pill" style="margin-top: 0.3rem">Ráno</span>
+                </div>
+              </article>
+              <article class="employee">
+                <div class="avatar">MČ</div>
+                <div>
+                  <h3>Martin Černý</h3>
+                  <p>Sklad &amp; logistika</p>
+                  <span class="pill" style="margin-top: 0.3rem">Celý den</span>
+                </div>
+              </article>
+              <article class="employee">
+                <div class="avatar">FP</div>
+                <div>
+                  <h3>Filip Procházka</h3>
+                  <p>Stavba PC · Praha</p>
+                  <span class="pill" style="margin-top: 0.3rem">Odpoledne</span>
+                </div>
+              </article>
+              <article class="employee">
+                <div class="avatar">NK</div>
+                <div>
+                  <h3>Nikola Krejčí</h3>
+                  <p>Zákaznická péče</p>
+                  <span class="pill" style="margin-top: 0.3rem">Dopoledne</span>
+                </div>
+              </article>
+              <article class="employee">
+                <div class="avatar">RB</div>
+                <div>
+                  <h3>Radek Blažek</h3>
+                  <p>Technik · Brno</p>
+                  <span class="pill pill-muted" style="margin-top: 0.3rem">Volno</span>
+                </div>
+              </article>
+              <article class="employee">
+                <div class="avatar">VH</div>
+                <div>
+                  <h3>Veronika Holá</h3>
+                  <p>Manažerka prodeje</p>
+                  <span class="pill" style="margin-top: 0.3rem">Celý den</span>
+                </div>
+              </article>
+              <article class="employee">
+                <div class="avatar">PJ</div>
+                <div>
+                  <h3>Pavel Jílek</h3>
+                  <p>QA &amp; diagnostika</p>
+                  <span class="pill pill-amber" style="margin-top: 0.3rem">Školení</span>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="panel span-2" id="smeny">
+            <div class="panel-head">
+              <h2 data-live="shift-range">Rozvrh směn · 30. 11.–4. 12. 2026</h2>
+              <span class="pill">Týdenní plán</span>
+            </div>
+            <div class="shift-board">
+              <div class="shift-row">
+                <div class="shift-name muted">Zaměstnanec</div>
+                <div class="shift-cell" data-live="shift-day" data-offset="0" style="background: transparent; color: var(--muted)">Po 30.</div>
+                <div class="shift-cell" data-live="shift-day" data-offset="1" style="background: transparent; color: var(--muted)">Út 1.</div>
+                <div class="shift-cell" data-live="shift-day" data-offset="2" style="background: transparent; color: var(--muted)">St 2.</div>
+                <div class="shift-cell" data-live="shift-day" data-offset="3" style="background: transparent; color: var(--muted)">Čt 3.</div>
+                <div class="shift-cell" data-live="shift-day" data-offset="4" style="background: transparent; color: var(--muted)">Pá 4.</div>
+              </div>
+              <div class="shift-row">
+                <div class="shift-name">T. Novák</div>
+                <div class="shift-cell on">Ráno</div>
+                <div class="shift-cell on">Ráno</div>
+                <div class="shift-cell off">—</div>
+                <div class="shift-cell on">Ráno</div>
+                <div class="shift-cell on">Ráno</div>
+              </div>
+              <div class="shift-row">
+                <div class="shift-name">E. Králová</div>
+                <div class="shift-cell on">Dop.</div>
+                <div class="shift-cell on">Dop.</div>
+                <div class="shift-cell on">Dop.</div>
+                <div class="shift-cell on">Dop.</div>
+                <div class="shift-cell late">Školení</div>
+              </div>
+              <div class="shift-row">
+                <div class="shift-name">J. Horák</div>
+                <div class="shift-cell on">Odp.</div>
+                <div class="shift-cell on">Odp.</div>
+                <div class="shift-cell on">Odp.</div>
+                <div class="shift-cell off">—</div>
+                <div class="shift-cell on">Odp.</div>
+              </div>
+              <div class="shift-row">
+                <div class="shift-name">A. Svobodová</div>
+                <div class="shift-cell on">Ráno</div>
+                <div class="shift-cell off">—</div>
+                <div class="shift-cell on">Ráno</div>
+                <div class="shift-cell on">Ráno</div>
+                <div class="shift-cell on">Ráno</div>
+              </div>
+              <div class="shift-row">
+                <div class="shift-name">M. Černý</div>
+                <div class="shift-cell on">Celý</div>
+                <div class="shift-cell on">Celý</div>
+                <div class="shift-cell on">Celý</div>
+                <div class="shift-cell on">Celý</div>
+                <div class="shift-cell on">Celý</div>
+              </div>
+              <div class="shift-row">
+                <div class="shift-name">F. Procházka</div>
+                <div class="shift-cell off">—</div>
+                <div class="shift-cell on">Odp.</div>
+                <div class="shift-cell on">Odp.</div>
+                <div class="shift-cell on">Odp.</div>
+                <div class="shift-cell on">Odp.</div>
+              </div>
+              <div class="shift-row">
+                <div class="shift-name">N. Krejčí</div>
+                <div class="shift-cell on">Dop.</div>
+                <div class="shift-cell on">Dop.</div>
+                <div class="shift-cell on">Dop.</div>
+                <div class="shift-cell on">Dop.</div>
+                <div class="shift-cell off">—</div>
+              </div>
+              <div class="shift-row">
+                <div class="shift-name">R. Blažek</div>
+                <div class="shift-cell off">—</div>
+                <div class="shift-cell off">—</div>
+                <div class="shift-cell late">Pohotovost</div>
+                <div class="shift-cell on">Odp.</div>
+                <div class="shift-cell on">Odp.</div>
+              </div>
+              <div class="shift-row">
+                <div class="shift-name">V. Holá</div>
+                <div class="shift-cell on">Celý</div>
+                <div class="shift-cell on">Celý</div>
+                <div class="shift-cell on">Celý</div>
+                <div class="shift-cell on">Celý</div>
+                <div class="shift-cell on">Celý</div>
+              </div>
+              <div class="shift-row">
+                <div class="shift-name">P. Jílek</div>
+                <div class="shift-cell late">Školení</div>
+                <div class="shift-cell late">Školení</div>
+                <div class="shift-cell on">QA</div>
+                <div class="shift-cell on">QA</div>
+                <div class="shift-cell on">QA</div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <span class="logo-word">PC<span>swap</span></span>
+          </div>
+          <p>
+            Interní správa spojuje objednávky, sklad, směny a manažerské přehledy tržeb do
+            jednoho layoutu.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Zákazník</h4>
+          <a href="katalog.html">Katalog &amp; šablony</a>
+          <a href="rezervace.html">Rezervace servisu</a>
+          <a href="profil.html">Uživatelský profil</a>
+        </div>
+        <div class="footer-col">
+          <h4>Firma</h4>
+          <a href="admin.html">Evidence objednávek</a>
+          <a href="admin.html">Sklad komponent</a>
+          <a href="admin.html">Rozvrh směn</a>
+        </div>
+        <div class="footer-col">
+          <h4>Kontakt</h4>
+          <address>
+            PCswap s.r.o.<br />
+            Korunní 98, Praha 10<br />
+            servis@pcswap.cz
+          </address>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span data-live="year">2026</span> PCswap · Semestrální práce · HTML &amp; CSS</span>
+        <span>Responzivní layout · bez frameworků</span>
+      </div>
+    </footer>
+    <script src="js/dates.js"></script>
+  </body>
+</html>
