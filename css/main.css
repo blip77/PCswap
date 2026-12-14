@@ -616,30 +616,30 @@ ul {
 }
 
 .pc-stage {
-  width: min(100%, 340px);
+  width: min(100%, 360px);
   position: relative;
-  padding: 0.5rem 0 2.25rem;
+  padding: 0.35rem 0 2.1rem;
 }
 
 .pc-glow {
   position: absolute;
-  width: 58%;
+  width: 62%;
   height: 58%;
-  right: 6%;
-  top: 16%;
+  right: 10%;
+  top: 18%;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(0, 201, 160, 0.28), transparent 70%);
+  background: radial-gradient(circle, rgba(0, 201, 160, 0.22), transparent 70%);
   filter: blur(18px);
 }
 
 .pc-art {
   display: block;
-  width: 88%;
+  width: 92%;
   margin: 0 auto;
   height: auto;
   position: relative;
   z-index: 1;
-  filter: drop-shadow(0 22px 28px rgba(8, 12, 20, 0.35));
+  filter: drop-shadow(0 18px 26px rgba(8, 12, 20, 0.38));
 }
 
 .pc-hud {
@@ -1941,7 +1941,7 @@ ul {
   }
 
   .pc-art {
-    width: 78%;
+    width: 88%;
   }
 
   .listing-item {
